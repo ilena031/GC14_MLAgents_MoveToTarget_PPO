@@ -1,0 +1,41 @@
+{
+    "step_penalty": {
+        "lesson_num": 0
+    },
+    "MoveToTarget": {
+        "checkpoints": [
+            {
+                "steps": 499990,
+                "file_path": "results/NoStepPenalty_Run02/MoveToTarget/MoveToTarget-499990.onnx",
+                "reward": 1.0,
+                "creation_time": 1796719760.243155,
+                "auxillary_file_paths": [
+                    "results/NoStepPenalty_Run02/MoveToTarget/MoveToTarget-499990.pt"
+                ]
+            },
+            {
+                "steps": 500021,
+                "file_path": "results/NoStepPenalty_Run02/MoveToTarget/MoveToTarget-500021.onnx",
+                "reward": 1.0,
+                "creation_time": 1796719760.277897,
+                "auxillary_file_paths": [
+                    "results/NoStepPenalty_Run02/MoveToTarget/MoveToTarget-500021.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 500021,
+            "file_path": "results/NoStepPenalty_Run02/MoveToTarget.onnx",
+            "reward": 1.0,
+            "creation_time": 1796719760.277897,
+            "auxillary_file_paths": [
+                "results/NoStepPenalty_Run02/MoveToTarget/MoveToTarget-500021.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2"
+    }
+}
